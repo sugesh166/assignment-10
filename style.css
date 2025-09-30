@@ -1,0 +1,12 @@
+
+    body {
+      background: #f8f9fa;
+    }
+    .container {
+      max-width: 400px;
+      margin-top: 60px;
+    }
+    .error {
+      color: red;
+      font-size: 0.875em;
+    }
